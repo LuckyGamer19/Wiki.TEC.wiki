@@ -2,4 +2,4 @@
 
 [Målpind](https://github.com/LuckyGamer19/Wiki.TEC/wiki/M%C3%A5lpind/_edit)
 
-[Tutorial](https://github.com/LuckyGamer19/Wiki.TEC/wiki/Mark-Down-:-Tutorial)
+[Mark Down: Tutorial](https://github.com/LuckyGamer19/Wiki.TEC/wiki/Mark-Down-%3A-Tutorial/_edit)
