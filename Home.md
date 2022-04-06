@@ -5,3 +5,6 @@ Studieteknik
 2.Eleven bliver introduceret til informationssøgning, motivation, planlægning, metode, rapportskrivning og formidling.
 
 3.Eleven opnår kompetencer til at håndtere de metodiske krav der stilles på en erhvervsuddannelse, og omsætte disse til korte foredrag, essays og/eller artikler
+
+
+[Målpind](https://github.com/LuckyGamer19/Wiki.TEC/wiki/H3)
