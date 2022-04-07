@@ -3,3 +3,5 @@
 [Målpind](https://github.com/LuckyGamer19/Wiki.TEC/wiki/M%C3%A5lpind/_edit)
 
 [Mark Down: Tutorial](https://github.com/LuckyGamer19/Wiki.TEC/wiki/Mark-Down-%3A-Tutorial/_edit)
+
+[Burndown chart](https://github.com/LuckyGamer19/Wiki.TEC/projects/1?add_cards_query=is%3Aopen)
