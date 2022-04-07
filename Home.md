@@ -10,4 +10,4 @@
 
 [UML_UserCase_Wireframe: Se UML_UserCase_Wireframe](https://github.com/LuckyGamer19/Wiki.TEC/wiki/UML_UserCase_Wireframe)
 
-[Wileframe_billeder](https://github.com/LuckyGamer19/Wiki.TEC/wiki/Wileframe)
+[Wireframe og Mockup (Billerder)](https://github.com/LuckyGamer19/Wiki.TEC/wiki/Wileframe--og-Mockup)
