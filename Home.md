@@ -1,4 +1,4 @@
-[Studieteknik](https://github.com/LuckyGamer19/Wiki.TEC/wiki/Studieteknik)
+[Se målpind](https://github.com/LuckyGamer19/Wiki.TEC/wiki/Se-m%C3%A5lpind)
 
 [Målpind](https://github.com/LuckyGamer19/Wiki.TEC/wiki/M%C3%A5lpind/_edit)
 
